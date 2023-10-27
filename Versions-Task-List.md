@@ -5,4 +5,4 @@ Ce document liste l'ensemble des tâches à faire et valider pour poster une nou
 - [ ] Ecrire un patch note 
 - [ ] Vérifier la validité du tutoriel
 - [ ] Vérification des performances
-- [ ] Jouer au moins 20 minutes à la build avant de la validité
+- [ ] Jouer une partie complète avant de poster la build
